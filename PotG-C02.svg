@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650" font-family="Arial,sans-serif" fill="#213834">
+<title>Garden elevation looking from the house — vertical timber and charcoal trim</title>
+<defs>
+<pattern id="wood" width="56" height="280" patternUnits="userSpaceOnUse"><rect width="56" height="280" fill="#99613c"/><path fill="#ab7045" d="M1 0h12v280H1zM29 0h12v280H29z"/><path fill="#855334" d="M43 0h12v280H43z"/><path stroke="#533825" d="M0 0v280M14 0v280M28 0v280M42 0v280"/><path stroke="#e2ab77" opacity=".5" d="M2 0v280M16 0v280M30 0v280M44 0v280"/></pattern>
+<pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7V0H7" stroke="#25302e" fill="none" stroke-width="1.2"/></pattern>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-opacity=".55"/><stop offset="1" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1280" height="650" fill="#faf8f2"/>
+<text x="78" y="57" font-size="30" font-weight="bold">Garden elevation  /  View from the house</text>
+<text x="78" y="93" font-size="19">Warm vertical timber   ·   charcoal fascia and frames   ·   solid entrance door</text>
+<path fill="#dce3d3" d="M0 420Q130 370 390 411T830 390T1280 390V487H0Z"/>
+<path fill="#b5c29e" d="M0 455H1280V493H0Z"/>
+<rect x="80" y="220" width="1000" height="240" fill="url(#wood)"/>
+<rect x="80" y="231" width="1000" height="45" fill="url(#shade)"/>
+<rect x="72" y="220" width="1016" height="16" fill="#282e31"/>
+<rect x="80" y="236" width="1000" height="5" fill="#161a1b"/>
+<rect x="80" y="450" width="1000" height="10" fill="#34383a"/>
+<rect x="553" y="248" width="104" height="212" fill="#1c2021"/><rect x="559" y="254" width="92" height="202" fill="#353b3d"/><path d="M637 352v25" stroke="#bac1bc" stroke-width="4"/>
+<path fill="#e2ebe2" d="M80 233H430V385H80Z M1080 233H1180V385H1080Z"/>
+<defs><g id="glass"><rect width="180" height="100" fill="#7ca3a9" stroke="#263635" stroke-width="7"/><path stroke="#c2dfdf" opacity=".74" stroke-width="6" d="M34 72l42-49M54 72l42-49"/></g></defs>
+<use href="#glass" x="840" y="265"/>
+<path fill="url(#mesh)" d="M80 233H430V385H80Z M1080 233H1180V385H1080Z"/>
+<path fill="url(#wood)" d="M80 385H430V460H80Z M1080 385H1180V460H1080Z"/>
+<path fill="none" stroke="#292f30" stroke-width="7" d="M80 457V233H430V457Z M80 385H430 M197 233V457 M313 233V457 M1080 457V233H1180V457Z M1080 385H1180"/>
+<path fill="#dad6c9" d="M550 460H660L708 493H502Z"/>
+<g font-size="17" text-anchor="middle"><text x="255" y="185">Meerkat run · mesh above timber</text><text x="605" y="185">Lobby</text><text x="930" y="185">Skunk room</text><text x="1130" y="185">Skunk run</text>
+<text x="255" y="527">3.50 m</text><text x="605" y="527">3.50 m</text><text x="930" y="527">3.00 m</text><text x="1130" y="527">1.00 m</text></g>
+<g font-size="17"><text x="78" y="568">11.00 m clear across. The meerkat room window sits 4.00 m behind the mesh front, beside the keeper door. See view 11.</text>
+<text x="78" y="610">PotG-C02  /  P07  /  13 Dec 2026  /  NTS  /  Garden face only · recessed room wall omitted</text><text x="1190" y="610" text-anchor="end" fill="#96361d">Concept — not for construction</text></g></svg>
