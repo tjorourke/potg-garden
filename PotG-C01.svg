@@ -3,7 +3,7 @@
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M0 293H420V297H0Z" fill="#994328" fill-rule="evenodd"/>
 <text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 39.685045 45.354249)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">PETS ON THE GREEN    /    GARDEN ANIMAL HOUSE</text>
 <text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 39.685045 90.70856)" font-size="9.877778" font-family="Helvetica" font-weight="bold" x="0" y="0">PotG-C01    /    Iguana only</text>
-<text fill="#425f5e" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 1150.8662 45.354249)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="-46.82913" y="0">14 Dec 2026    /    Rev A</text>
+<text fill="#425f5e" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 1150.8662 45.354249)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="-46.82913" y="0">14 Dec 2026    /    Rev B</text>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 1150.8662 90.70856)" font-size="5.291667" font-family="Helvetica" font-weight="bold" x="-75.15754" y="0">Option 2   /   9000 &#x00d7; 7500 clear</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M14 22H406"/>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 39.685045 807.874)" font-size="4.586111" font-family="Helvetica" font-weight="bold" x="0" y="0">Concept, not for construction</text>
@@ -398,7 +398,9 @@
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M88.05 143.5H89.25"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M90.15 143.5H91.35"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M92.25 143.5H93.45"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M93.75 143.5 95.5 119.5"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M70.05 127.875H72.450008V136.625H70.05Z" fill="#f9eddc" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M70.05 127.875H72.450008V136.625H70.05Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M72.45 132.25 95.5 119.5"/>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 270.70869 515.9055)" font-size="3.704167" font-family="Helvetica" font-weight="bold" x="-9.056687" y="0">D5  SOLID</text>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 270.70869 529.2283)" font-size="3.527778" font-family="Helvetica" x="-8.875889" y="0">900 &#x00d7; 2060</text>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 270.70869 542.55117)" font-size="3.527778" font-family="Helvetica" x="-6.863292" y="0">150 right</text>
@@ -497,13 +499,18 @@
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".14" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ab865d" d="M274 126.9V99"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".14" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ab865d" d="M276 126.9V99"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M178 126.9H278V129H178Z" fill="#133a39" fill-rule="evenodd"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M228.625 99H239.875V124.75H228.625Z" fill="#365452" fill-rule="evenodd"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".3" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M228.625 99H239.875V124.75H228.625Z"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M235.875 110.975H238.875V111.875H235.875Z" fill="#f9eddc" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M228.625 99H239.875V124.75H228.625Z" fill="#ca9868" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M228.625 99H239.875V124.75H228.625Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M236.6125 111.3325H239.08751V112.1325H236.6125Z" fill="#133a39" fill-rule="evenodd"/>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 664.0158 578.2677)" font-size="3.527778" font-family="Helvetica" font-weight="bold" x="-2.25425" y="0">D1</text>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M196.125 99H207.375V124.75H196.125Z" fill="#365452" fill-rule="evenodd"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".3" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M196.125 99H207.375V124.75H196.125Z"/>
-<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M203.375 110.975H206.375V111.875H203.375Z" fill="#f9eddc" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M196.125 99H207.375V124.75H196.125Z" fill="#ca9868" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M196.125 99H207.375V124.75H196.125Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M204.1125 111.3325H206.58751V112.1325H204.1125Z" fill="#133a39" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M199.5625 99.60625H203.9375V104.393749H199.5625Z" fill="#f9eddc" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M199.5625 99.60625H203.9375V104.393749H199.5625Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M199.5625 103.4362H200.875"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M199.5625 100.5637H200.875"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".7" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M202.5375 102H204.375"/>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 571.88986 578.2677)" font-size="3.527778" font-family="Helvetica" font-weight="bold" x="-2.25425" y="0">D5</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M179.5 110.875H194.5V123.375H179.5Z" fill="#d0ebf1" fill-rule="evenodd"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#096580" d="M179.5 110.875H194.5V123.375H179.5Z"/>
@@ -622,7 +629,7 @@
 <path transform="matrix(2.834646,0,0,-2.834646,408.18904,762.51968)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M-1.2-1.2 1.2 1.2"/>
 <path transform="matrix(2.834646,0,0,-2.834646,408.18904,762.51968)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M48.8-1.2 51.2 1.2"/>
 <text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 479.05519 757.70077)" font-size="3.880556" font-family="Helvetica" font-weight="bold" x="-4.315178" y="0">4000</text>
-<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 413.8583 731.33859)" font-size="3.704167" font-family="Helvetica" font-weight="bold" x="0" y="0">914.4 min. soil</text>
+<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 413.8583 731.33859)" font-size="3.704167" font-family="Helvetica" font-weight="bold" x="0" y="0">914.4 soil</text>
 <text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 612.2835 612.28347)" font-size="4.056944" font-family="Helvetica" font-weight="bold" x="0" y="0">Skunk run   /   1:80</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M222 46H234.5V74.25H222Z" fill="#eaf3ee" fill-rule="evenodd"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".16" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#425f5e" d="M224 74.25V55.375"/>
@@ -663,7 +670,7 @@
 <path transform="matrix(2.834646,0,0,-2.834646,629.2914,762.51968)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M-1.2-1.2 1.2 1.2"/>
 <path transform="matrix(2.834646,0,0,-2.834646,629.2914,762.51968)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M11.3-1.2 13.7 1.2"/>
 <text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 647.00796 757.70077)" font-size="3.880556" font-family="Helvetica" font-weight="bold" x="-4.315178" y="0">1000</text>
-<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 617.9528 739.8425)" font-size="3.704167" font-family="Helvetica" font-weight="bold" x="0" y="0">304.8 min. soil</text>
+<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 617.9528 739.8425)" font-size="3.704167" font-family="Helvetica" font-weight="bold" x="0" y="0">304.8 soil</text>
 <text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 737.00796 612.28347)" font-size="4.056944" font-family="Helvetica" font-weight="bold" x="0" y="0">Section at W5   /   1:80</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M260 46H303.75V76H260Z"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M260 73.9H303.75V76H260Z" fill="#133a39" fill-rule="evenodd"/>
@@ -690,7 +697,7 @@
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M319 242H406V255H319Z" fill="#133a39" fill-rule="evenodd"/>
 <text fill="#ffffff" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 915.59066 144.56684)" font-size="5.291667" font-family="Helvetica" font-weight="bold" x="0" y="0">Plan key   /   1:40</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M320 234.5H331"/>
-<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 949.6064 181.41724)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">SOLID door</text>
+<text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 949.6064 181.41724)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">SOLID wooden door</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#096580" d="M320 226.5H331"/>
 <text fill="#096580" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 949.6064 204.09442)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">Fixed ACRYLIC panel</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".7" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#425f5e" d="M320 218.5H322"/>
@@ -701,14 +708,14 @@
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".72" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M322 214V207"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".3" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M329 214C329 210.134 325.866 207 322 207"/>
 <text fill="#994328" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 949.6064 252.28339)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">Trial swing</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 280.62989)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Read width &#x00d7; height, then the offset from the</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 295.93696)" font-size="4.233333" font-family="Helvetica" x="0" y="0">named corner to the near edge. Front faces</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 311.24409)" font-size="4.233333" font-family="Helvetica" x="0" y="0">the lawn.</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 332.22044)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Measure D1&#x2013;D3 from lobby corners and other</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 347.52754)" font-size="4.233333" font-family="Helvetica" x="0" y="0">openings from their animal room. The right</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 362.8346)" font-size="4.233333" font-family="Helvetica" x="0" y="0">depth chain is for the centre bay.</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 383.81098)" font-size="4.233333" font-family="Helvetica" x="0" y="0">D5 and D6 each include a low, independently</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 399.11808)" font-size="4.233333" font-family="Helvetica" x="0" y="0">lockable hatch. Confirm sizes.</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 280.62989)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Width &#x00d7; height, then offset to the near edge.</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 295.93696)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Front faces the lawn.</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 316.91334)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Measure D1&#x2013;D3 from lobby corners and the</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 332.22044)" font-size="4.233333" font-family="Helvetica" x="0" y="0">rest from the animal room. Right depths refer</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 347.52754)" font-size="4.233333" font-family="Helvetica" x="0" y="0">to the centre bay.</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 368.50389)" font-size="4.233333" font-family="Helvetica" x="0" y="0">D5 is a solid wooden door with integral</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 383.81098)" font-size="4.233333" font-family="Helvetica" x="0" y="0">lockable hatch. D6 also has a low lockable</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 399.11808)" font-size="4.233333" font-family="Helvetica" x="0" y="0">hatch. Confirm hatch sizes.</text>
 <text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 430.8661)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">Meerkat run to D1   /   550 clear</text>
 <text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 450.70863)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">Close D1 before opening inner doors.</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b6ccc5" d="M319 131H406"/>
@@ -718,8 +725,9 @@
 <text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 558.4252)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">Door head 2060   /   Panel head 1950</text>
 <text fill="#096580" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 578.2677)" font-size="4.233333" font-family="Helvetica" font-weight="bold" x="0" y="0">W1, W2, W5   /   sill 950</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".32" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b6ccc5" d="M319 78H406"/>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 643.46456)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Allow for drainage and a digging barrier below</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 658.7716)" font-size="4.233333" font-family="Helvetica" x="0" y="0">the usable soil. Mesh is schematic.</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 643.46456)" font-size="4.233333" font-family="Helvetica" x="0" y="0">Allow for drainage and a</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 658.7716)" font-size="4.233333" font-family="Helvetica" x="0" y="0">digging barrier below the usable</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 674.07876)" font-size="4.233333" font-family="Helvetica" x="0" y="0">soil. Mesh is schematic.</text>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M319 44.9H331.5V47H319Z" fill="#133a39" fill-rule="evenodd"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".22" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M319 44.9H331.5V47H319Z"/>
 <path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M331.5 44.9H344V47H331.5Z" fill="#ffffff" fill-rule="evenodd"/>
@@ -731,5 +739,14 @@
 <text fill="#425f5e" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 728.5039)" font-size="3.527778" font-family="Helvetica" font-weight="bold" x="-.980722" y="0">0</text>
 <text fill="#425f5e" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 975.1182 728.5039)" font-size="3.527778" font-family="Helvetica" font-weight="bold" x="-3.039181" y="0">1 m</text>
 <text fill="#425f5e" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 1045.9844 728.5039)" font-size="3.527778" font-family="Helvetica" font-weight="bold" x="-3.039181" y="0">2 m</text>
-<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 754.01577)" font-size="3.880556" font-family="Helvetica" font-weight="bold" x="0" y="0">Floor plan only   /   Print A3 at 100%</text>
+<text fill="#133a39" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 904.2521 754.01577)" font-size="3.880556" font-family="Helvetica" font-weight="bold" x="0" y="0">Plan only   /   A3 at 100%</text>
+<text fill="#17645d" xml:space="preserve" transform="matrix(2.834646 0 -0 2.834646 1114.0159 643.46456)" font-size="3.880556" font-family="Helvetica" font-weight="bold" x="-10.13795" y="0">D5   /   1:60</text>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M385.5 31H400.5V65.33333H385.5Z" fill="#ca9868" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M385.5 31H400.5V65.33333H385.5Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M396.15 47.71H399.44999V48.51H396.15Z" fill="#133a39" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" d="M390.0833 31.80833H395.91667V38.191667H390.0833Z" fill="#f9eddc" fill-rule="evenodd"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#994328" d="M390.0833 31.80833H395.91667V38.191667H390.0833Z"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M390.0833 36.915H391.8333"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M390.0833 33.085H391.8333"/>
+<path transform="matrix(2.834646,0,0,-2.834646,0,841.8898)" stroke-width=".7" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#133a39" d="M394.05 35H396.5"/>
 </svg>

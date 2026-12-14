@@ -2,7 +2,7 @@
 
 Two concept designs for a garden animal house. Concept only, not for construction.
 
-**[Open the builder pack (PDF, 5 A3 sheets)](PotG-builder-pack.pdf)**
+**[Open the builder pack (PDF, 6 A3 sheets)](PotG-builder-pack.pdf)**
 
 The PDF may download on a phone. Every plan and picture is also shown below.
 
@@ -34,7 +34,15 @@ The same layout without the Tegu: meerkats, lobby with the iguana room behind it
 | **Iguana room** | **Roof off** |
 | ![C01 iguana room](renders/PotG-C01/03-ronnie.jpg) | ![C01 roof off](renders/PotG-C01/04-roof-off.jpg) |
 
+## Meerkat run door · Both options
+
+D5 is a solid wooden door with integral lockable hatch, shown here from the run.
+
+![D5 with a low hatch in the timber leaf](renders/meerkat-door-hatch.jpg)
+
 ## Regenerate
+
+The C03 render also writes the shared door close-up. Use `--only=05` to render just that view.
 
 ```sh
 python3 c02.py

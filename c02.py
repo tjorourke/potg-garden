@@ -2,6 +2,7 @@
 python3 c02.py [c03|c01] writes the plans and 1.5x PNG proofs.
 /tmp/potg3d/bin/python c02.py render c03 (or c01) builds the Cycles views.
 Use --check for geometry only or --only=01,04 to render selected views.
+C03 includes the shared detail (--only=05).
 """
 import sys
 from pathlib import Path
@@ -12,12 +13,7 @@ DOOR = (900, 2060)
 HEAD = 1950
 HEIGHTS = dict(overall=2400, ceiling=2232, mesh=2260, base=750)
 BENCH = (2200, 450)
-GUIDE = {
-    # Minimum L, D, H and ideal L, D range, H range, in mm.
-    I: ((2400,1200,1800), (3600,(1800,1800),(1800,2400))),
-    T: ((2400,1200,1200), (3000,(1200,1500),(1200,None))),
-}
-SOIL = (300,600)
+TEGU_SOIL = 300
 
 
 def layout_data(both):
@@ -60,6 +56,64 @@ def shots(d):
 
 SHOTS_C03, SHOTS_C01 = shots(C03), shots(C01)
 
+# Same wall, leaf and hatch in both layouts. Render once, before the roof cut.
+DETAIL = ('meerkat-door-hatch',(2.67,-2.45,1.11),(1.91,0,1.04),22,'door')
+HATCH = (.35,.383,.0485)  # Illustrative insert width, height and sill in metres.
+
+GEO_DOOR = r"""
+doorwood=mat('Timber door',(.46,.40,.33),.5,'wood')
+framewood=mat('Timber casing',(.30,.25,.20),.5,'wood')
+def door(axis,c,u,sign=1,hatch=False,signage=None):
+    def part(du,z,w,t,h,m,offset):
+        return bar(axis,c+sign*offset,u+du,z,w,t,h,m)
+    w,h=(v/1000 for v in DOOR)
+    for j in (-1,1):
+        part(j*(w/2+.024),h/2,.042,.185,h,framewood,0)
+    part(0,h+.023,w+.09,.185,.04,framewood,0)
+    leaf=part(0,h/2,w,.114,h,doorwood,0)
+    if hatch=='D5':
+        # D5 has a through-opening in the leaf. Keep the small timber shutter
+        # closed in the views, with one surround, hinges and a locking bolt.
+        hw,hh,sill=HATCH
+        z=sill+hh/2
+        cutter=part(0,z,hw+.008,.2,hh+.008,doorwood,0)
+        cut=leaf.modifiers.new('Hatch opening','BOOLEAN')
+        cut.object=cutter
+        cut.operation='DIFFERENCE'
+        leaf.modifiers.move(1,0)
+        b.context.view_layer.objects.active=leaf
+        b.ops.object.modifier_apply(modifier=cut.name)
+        data.objects.remove(cutter,do_unlink=True)
+        shutter=part(0,z,hw,.12,hh,woods[1],0)
+        shutter.name='D5 integral hatch'
+        for side in (-1,1):
+            for j in (-1,1):
+                part(j*(hw/2+.027),z,.044,.023,hh+.01,framewood,.067*side)
+                part(0,z+j*(hh/2+.027),hw+.098,.023,.044,framewood,.067*side)
+        for level in (z-.113,z+.113):
+            part(-.145,level,.131,.021,.032,dark,.078)
+            part(-.177,level,.018,.026,.056,bronze,.087)
+            for dx in (-.195,-.097):
+                part(dx,level,.009,.006,.009,bronze,.09)
+        part(.115,z,.114,.018,.053,dark,.069)
+        part(.201,z,.041,.021,.053,dark,.088)
+        part(.146,z,.142,.023,.014,bronze,.098)
+        part(.114,z-.018,.014,.028,.048,bronze,.106)
+        part(.114,z-.046,.038,.028,.043,dark,.119)
+        part(.114,z-.046,.008,.004,.012,bronze,.134)
+    for side in (1,-1):
+        part(.357,1.016,.047,.024,.19,bronze,.065*side)
+        part(.298,1.04,.154,.049,.025,bronze,.096*side)
+        for z in (.24,1.04,1.84):
+            part(-.452,z,.021,.024,.105,bronze,.061*side)
+        if hatch=='D6':
+            # D6 retains the existing low framed panel and bronze catch.
+            part(0,.244,.44,.034,.468,doorwood,.069*side)
+            part(0,.24,.35,.023,.383,woods[2],.09*side)
+            part(0,.388,.155,.033,.03,bronze,.116*side)
+            part(.085,.375,.027,.036,.077,bronze,.118*side)
+"""
+
 GEO_BODY = r"""
 acrylic=mat('Fixed acrylic',(.86,.92,.88),.03)
 ap=acrylic.node_tree.nodes['Principled BSDF']
@@ -86,9 +140,9 @@ def panel(k):
 for ref,k,lo,hi,sign in [('W1','D5',0,left,-1),('W2','D6',0,rear,1)]:
     axis,c,start,width,h=panel(ref)
     u=centre(k)
-    outside(1-axis,c,lo,start,u if u<start else None,sign,True)
+    outside(1-axis,c,lo,start,u if u<start else None,sign,k)
     glazed(*panel(ref))
-    outside(1-axis,c,start+width,hi,u if u>start else None,sign,True)
+    outside(1-axis,c,start+width,hi,u if u>start else None,sign,k)
     if sign==1:
         boards(1,c+.056,start,start+width,HEAD/1000-h)
         bar(1,c+.056,start+width/2,2.11,width,.034,.32,woods[2])
@@ -213,7 +267,7 @@ groups[I]=set(s.objects)-before
 if T in bounds:
     before=set(s.objects)
     x0,y0,x1,y1=bounds[T]
-    soil=SOIL[0]/1000
+    soil=TEGU_SOIL/1000
     box(pos(.5,.5,soil/2),(x1-x0-.17,y1-y0-.2,soil),sand,.01)
     for j,h in enumerate([.55,.7,.45]):stack(x0+1.25+.3*j,y1-.31,h+soil,.17,.13,soil)
     log(pos(.23,.62,soil+.19),pos(.73,.71,soil+.19),.19,.19)
@@ -281,6 +335,12 @@ cam=obj('Review',data.cameras.new('Lens'),(0,0,0));s.camera=cam
 shots=SHOTS
 out=Path(OUTDIR);out.mkdir(parents=True,exist_ok=True)
 for name,eye,target,lens,mode in shots:
+    if mode=='door':
+        fill=obj('Hatch fill',data.lights.new('Bounce','AREA'),(2.35,-1.45,1.25))
+        fill.data.energy=38
+        fill.data.size=1.4
+        fill.data.color=(1,.88,.71)
+        aim(fill,(1.9,0,.25))
     if mode=='lawn':
         # A soft tree line beyond the illustrative hedge, masking the edge
         # of the ground plane. Reuse the foliage meshes without a site model.
@@ -314,7 +374,10 @@ for name,eye,target,lens,mode in shots:
         for a in run_shell | groups[MR]:a.hide_render=mode in ('lobby-cut','rooms-in')
     for a in roof:a.hide_render=mode=='roof-off'
     cam.location=eye;aim(cam,target);cam.data.lens=lens
-    s.render.filepath=str((out/(name+'.jpg')).resolve());b.ops.render.render(write_still=True)
+    folder=out.parent if mode=='door' else out
+    s.render.filepath=str((folder/(name+'.jpg')).resolve())
+    b.ops.render.render(write_still=True)
+    if mode=='door':fill.hide_render=True
     if mode=='lawn':
         for a in backdrop:a.hide_render=True
     print('DONE',name,flush=True)
@@ -326,7 +389,16 @@ def verify_scene(layout, scene, bpy, panel_material, door_material, furnishings)
     bpy.context.view_layer.update()
     meshes = [o for o in scene.objects if o.type == 'MESH']
     panels = [o for o in meshes if o.active_material == panel_material]
-    doors = [o for o in meshes if o.active_material == door_material and abs(o.dimensions.z-DOOR[1]/1000)<.001]
+    doors = [o for o in meshes if o.active_material == door_material
+             and abs(o.dimensions.z-DOOR[1]/1000)<.001
+             and abs(max(o.dimensions.x,o.dimensions.y)-DOOR[0]/1000)<.001]
+    hatch = scene.objects['D5 integral hatch']
+    hw,hh,sill = HATCH
+    assert all(abs(a-b)<.001 for a,b in zip(hatch.dimensions,(hw,.12,hh)))
+    assert abs(hatch.location.x-layout['doors']['D5'][2])<.001
+    assert abs(hatch.location.y-layout['doors']['D5'][1])<.001
+    assert abs(hatch.location.z-(sill+hh/2))<.001
+    assert hw<DOOR[0]/1000 and 0<sill<sill+hh<DOOR[1]/2000
     for ref,(axis,c,start,w) in layout['panels'].items():
         # visualise.py models the panel inside the nominal frame.
         h = layout['heights'][ref]
@@ -340,6 +412,14 @@ def verify_scene(layout, scene, bpy, panel_material, door_material, furnishings)
         matches = [o for o in doors if abs(o.location[axis]-c)<.001 and
                    abs(o.location[1-axis]-u)<.001 and abs(o.dimensions[1-axis]-DOOR[0]/1000)<.001]
         assert len(matches)==1, ref
+        if ref=='D5':
+            # A ray through the closed shutter must miss the leaf itself.
+            leaf = matches[0]
+            centre = leaf.matrix_world.inverted() @ hatch.location
+            centre.y = -.2
+            assert not leaf.ray_cast(centre,(0,1,0))[0]
+            centre.z += hh
+            assert leaf.ray_cast(centre,(0,1,0))[0]
         doors.remove(matches[0])
     assert not doors and not panels, 'Unexpected extra door or viewing panel'
     print('Checked solid doors and fixed acrylic panels against plan', flush=True)
@@ -366,11 +446,15 @@ def verify_scene(layout, scene, bpy, panel_material, door_material, furnishings)
 def render(c03=False, c01=False):
     assert c03 != c01, 'Select c03 or c01'
     layout = C03 if c03 else C01
-    shots = SHOTS_C03 if c03 else SHOTS_C01
+    # The roof-off cut changes the shell, so it must come last.
+    views = {'05': DETAIL} if c03 else {}
+    views.update({shot[0][:2]:shot for shot in (SHOTS_C03 if c03 else SHOTS_C01)})
     for arg in sys.argv:
         if arg.startswith('--only='):
-            shots = [s for s in shots if s[0][:2] in arg[7:].split(',')]
-            assert shots
+            selected = arg[7:].split(',')
+            assert set(selected) <= views.keys(), selected
+            views = {k:v for k,v in views.items() if k in selected}
+    shots = list(views.values())
     src = Path('visualise.py').read_text()
     def between(a,b):
         i,j=src.index(a),src.index(b)
@@ -378,7 +462,9 @@ def render(c03=False, c01=False):
         return src[i:j]
     head = src[:src.index('; glass=mat(')] + '\n' + between('def obj(name,o,loc):','outside(0,0,0,.12')
     head = head.replace('height-.104,glass)', 'height-.104,acrylic)')
-    head = head.replace('1.032,.903,.114,2.045','DOOR[1]/2000,DOOR[0]/1000,.114,DOOR[1]/1000')
+    head = head.replace("'/tmp/potg'+tex+'.jpg'", "('/tmp/potgash.jpg' if tex=='wood' else '/tmp/potg'+tex+'.jpg')")
+    head = head.replace('(i,.61*i,.36*i)', '(i*.96,i*.93,i*.86)')
+    head = head[:head.index('def door(')] + GEO_DOOR + head[head.index('    if signage:'):]
     opts = Path('options.py').read_text()
     outside_src = Path('outdoor.py').read_text()
     props = opts[opts.index('R.seed(727)'):opts.index('def habitat(style)')]
@@ -392,7 +478,9 @@ def render(c03=False, c01=False):
              between('for j in range(3):\n    y=-2.97','box((5,0,-.175)'), dry,
              'run_props=set(s.objects)-before',
              between('box((5,0,-.175)','import bmesh').replace('(60,60,.26)','(260,260,.26)').replace('5.25+i','entry+i'),
-             GEO_DRESS, 'verify_scene(layout,s,b,acrylic,dark,groups)']
+             GEO_DRESS, 'verify_scene(layout,s,b,acrylic,doorwood,groups)']
+    parts = [q.replace("for j in range(12):\n    for i in [-1,1]:box((entry+i*.44,-.43-j*.85,-.039),(.867,.839,.065),floor,.006)\n", "") for q in parts]
+    assert not any('entry+i*.44' in q for q in parts), 'path not removed'
     g = dict(globals(), MEERKATS=M, layout=layout, SHOTS=shots, SAMPLES=128,
              OUTDIR='renders/PotG-C03' if c03 else 'renders/PotG-C01')
     if '--check' not in sys.argv:
