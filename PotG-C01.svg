@@ -2,7 +2,7 @@
 <title>Garden animal house | L-shaped wireframe in metres</title>
 <rect width="1320" height="1110" fill="white"/>
 <text x="60" y="47" font-size="31" font-weight="bold">Garden house   /   L-shaped floor plan</text><text x="1260" y="45" text-anchor="end" fill="#963c25">Concept — not for construction</text>
-<text x="60" y="83">PotG-C01  ·  P07  /  13 Dec 2026  /  metres  /  NTS  /  Rear fence at top, approach from lawn below</text>
+<text x="60" y="83">PotG-C01  ·  P08  /  14 Dec 2026  /  metres  /  NTS  /  Rear fence at top, approach from lawn below</text>
 <g fill="none" stroke="#405763" stroke-width="1.5"><path d="M120 136H1220M120 125v66M1220 125v66M120 177H1220M470 168v23M820 168v23M1120 168v23M50 200V950M38 200h68M38 950h68M90 200V950M80 550h26M1250 200V550M1240 200h20M1240 550h20"/></g>
 <g text-anchor="middle"><text x="670" y="126" font-weight="bold">11.00 m total width</text><text x="295" y="169">3.50 m</text><text x="645" y="169">3.50 m</text><text x="970" y="169">3.00 m</text><text x="1170" y="169">1.00 m</text>
 <text transform="translate(37 575) rotate(-90)" font-weight="bold">7.50 m total depth</text><text transform="translate(81 375) rotate(-90)">3.50 m</text><text transform="translate(81 750) rotate(-90)">4.00 m</text><text transform="translate(1278 375) rotate(-90)">3.50 m</text></g>
@@ -13,11 +13,14 @@
 <text x="295" y="387">3.50 × 3.50 m</text><text x="295" y="418">12.25 m²</text><text x="645" y="310">3.50 × 2.00 m · 7.00 m²</text><text x="645" y="495">3.50 × 1.50 m · 5.25 m²</text><text x="970" y="387">3.00 × 3.50 m</text><text x="970" y="418">10.50 m²</text>
 <text x="295" y="639">3.50 × 4.00 m · 14.00 m²</text><text transform="translate(1163 375) rotate(-90)">Skunk run · 1.00 × 3.50 m</text><text transform="translate(1193 375) rotate(-90)">3.50 m²</text>
 <text x="383" y="735" font-size="17">Log lookout</text><text transform="translate(175 760) rotate(-90)" font-size="16">Tunnel access lids</text><text x="645" y="596" font-weight="bold">↑ Main entrance</text><text x="505" y="520">←</text><text x="785" y="520">→</text></g>
-<g fill="none" stroke-width="13"><path stroke="#17373c" d="M600 550h90M600 400h90M470 450v90M820 450v90"/><path stroke="#754998" d="M325 550h90M1120 415v90"/><path stroke="#dc792d" d="M354 550h32M1120 442.5v35"/><path stroke="#148cab" stroke-width="10" d="M132 550h180M880 550h180M697 400h120M470 410v30M820 410v30"/></g>
-<text x="222" y="531" text-anchor="middle" font-size="16" fill="#146781">Window to run</text>
+<g fill="none" stroke-width="13"><path stroke="#17373c" d="M600 550h90M600 400h90M470 450v90M820 450v90"/><path stroke="#754998" d="M325 550h90M1120 415v90"/><path stroke="#dc792d" d="M354 550h32M1120 442.5v35"/><path stroke="#148cab" stroke-width="10" d="M132 550h180M880 550h180M697 400h120M470 410v30"/></g>
+<text x="222" y="531" text-anchor="middle" font-size="16" fill="#146781">W1 · Acrylic to run</text>
+<g text-anchor="middle" font-size="16" fill="#146781">
+<text x="970" y="531">W2 · Acrylic to lawn</text><text x="440" y="430">W3</text><text x="754" y="385">W5 · Acrylic</text></g>
+<text x="540" y="974">W3 beside the meerkat door only. No skunk lobby panel or door panes.</text>
 <text x="540" y="673" font-size="24" font-weight="bold">Clear space · before walls and posts</text><text x="540" y="713">Indoors 35.00 m² + runs 17.50 m² = 52.50 m²</text>
 <text x="540" y="752">Proposed height 2.40 m overall. Check internal headroom.</text><text x="540" y="791">The 4 m return projects towards the house on the left.</text>
 <text x="540" y="830">Minimum usable digging depth above drainage:</text><text x="540" y="861">Meerkats 0.9144 m (3 ft) · skunk 0.3048 m (1 ft)</text>
-<text x="540" y="907">Meerkat window faces its run · trial size 1.80 × 1.00 m.</text><text x="540" y="941">Check window framing, lobby panels, door swings and accessible exit.</text>
-<text x="120" y="1013">■ Lobby doors<tspan dx="35" fill="#148cab">■ Windows</tspan><tspan dx="35" fill="#754998">■ Keeper doors</tspan><tspan dx="35" fill="#b95920">■ Lockable hatches in keeper doors</tspan></text>
+<text x="540" y="907">Meerkat window faces its run · trial size 1.80 × 1.00 m.</text><text x="540" y="941">Check panel framing, door swings and accessible exit.</text>
+<text x="120" y="1013">■ Solid lobby doors<tspan dx="35" fill="#148cab">■ Fixed acrylic</tspan><tspan dx="35" fill="#754998">■ Solid keeper doors</tspan><tspan dx="35" fill="#b95920">■ Lockable low hatches</tspan></text>
 <text x="120" y="1064">Survey required. Add walls, posts, roof edges, fence clearances and paths before checking the garden fit.</text></svg>

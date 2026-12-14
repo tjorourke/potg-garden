@@ -35,11 +35,8 @@
 <line x1="472.0" y1="346.0" x2="472.0" y2="150.0" stroke="#193B3C" stroke-width="3.5"/>
 <line x1="346.0" y1="284.4" x2="346.0" y2="150.0" stroke="#193B3C" stroke-width="3.5"/>
 <line x1="220.0" y1="284.4" x2="472.0" y2="284.4" stroke="#193B3C" stroke-width="3.5"/>
-<line x1="472.0" y1="411.3" x2="472.0" y2="346.0" stroke="#193B3C" stroke-width="3.5"/>
-<line x1="640.0" y1="411.3" x2="640.0" y2="346.0" stroke="#193B3C" stroke-width="3.5"/>
-<line x1="472.0" y1="411.3" x2="640.0" y2="411.3" stroke="#193B3C" stroke-width="3.5"/>
-<rect x="80.0" y="346.0" width="196.0" height="224.0" fill="none" stroke="#193B3C" stroke-width="2.5" stroke-dasharray="7 4"/>
-<rect x="472.0" y="346.0" width="168.0" height="65.3" fill="none" stroke="#193B3C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M 80.0 346.0 V 353.0 M 276.0 346.0 V 353.0 M 80.0 357.0 V 364.0 M 276.0 357.0 V 364.0 M 80.0 368.0 V 375.0 M 276.0 368.0 V 375.0 M 80.0 379.0 V 386.0 M 276.0 379.0 V 386.0 M 80.0 390.0 V 397.0 M 276.0 390.0 V 397.0 M 80.0 401.0 V 408.0 M 276.0 401.0 V 408.0 M 80.0 412.0 V 419.0 M 276.0 412.0 V 419.0 M 80.0 423.0 V 430.0 M 276.0 423.0 V 430.0 M 80.0 434.0 V 441.0 M 276.0 434.0 V 441.0 M 80.0 445.0 V 452.0 M 276.0 445.0 V 452.0 M 80.0 456.0 V 463.0 M 276.0 456.0 V 463.0 M 80.0 467.0 V 474.0 M 276.0 467.0 V 474.0 M 80.0 478.0 V 485.0 M 276.0 478.0 V 485.0 M 80.0 489.0 V 496.0 M 276.0 489.0 V 496.0 M 80.0 500.0 V 507.0 M 276.0 500.0 V 507.0 M 80.0 511.0 V 518.0 M 276.0 511.0 V 518.0 M 80.0 522.0 V 529.0 M 276.0 522.0 V 529.0 M 80.0 533.0 V 540.0 M 276.0 533.0 V 540.0 M 80.0 544.0 V 551.0 M 276.0 544.0 V 551.0 M 80.0 555.0 V 562.0 M 276.0 555.0 V 562.0 M 80.0 566.0 V 570.0 M 276.0 566.0 V 570.0 M 80.0 570.0 H 87.0 M 91.0 570.0 H 98.0 M 102.0 570.0 H 109.0 M 113.0 570.0 H 120.0 M 124.0 570.0 H 131.0 M 135.0 570.0 H 142.0 M 146.0 570.0 H 153.0 M 157.0 570.0 H 164.0 M 168.0 570.0 H 175.0 M 179.0 570.0 H 186.0 M 190.0 570.0 H 197.0 M 201.0 570.0 H 208.0 M 212.0 570.0 H 219.0 M 223.0 570.0 H 230.0 M 234.0 570.0 H 241.0 M 245.0 570.0 H 252.0 M 256.0 570.0 H 263.0 M 267.0 570.0 H 274.0" fill="none" stroke="#193B3C" stroke-width="2.5"/>
+<path d="M 472.0 346.0 V 353.0 M 640.0 346.0 V 353.0 M 472.0 357.0 V 364.0 M 640.0 357.0 V 364.0 M 472.0 368.0 V 375.0 M 640.0 368.0 V 375.0 M 472.0 379.0 V 386.0 M 640.0 379.0 V 386.0 M 472.0 390.0 V 397.0 M 640.0 390.0 V 397.0 M 472.0 401.0 V 408.0 M 640.0 401.0 V 408.0 M 472.0 411.3 H 479.0 M 483.0 411.3 H 490.0 M 494.0 411.3 H 501.0 M 505.0 411.3 H 512.0 M 516.0 411.3 H 523.0 M 527.0 411.3 H 534.0 M 538.0 411.3 H 545.0 M 549.0 411.3 H 556.0 M 560.0 411.3 H 567.0 M 571.0 411.3 H 578.0 M 582.0 411.3 H 589.0 M 593.0 411.3 H 600.0 M 604.0 411.3 H 611.0 M 615.0 411.3 H 622.0 M 626.0 411.3 H 633.0 M 637.0 411.3 H 640.0" fill="none" stroke="#193B3C" stroke-width="2.5"/>
 <line x1="348.8" y1="346.0" x2="399.2" y2="346.0" stroke="#994524" stroke-width="7"/>
 <text x="374.0" y="363.0" font-size="12" font-weight="bold" fill="#994524" text-anchor="middle">D1</text>
 <line x1="220.0" y1="340.4" x2="220.0" y2="290.0" stroke="#994524" stroke-width="7"/>
@@ -77,7 +74,7 @@
 <line x1="658.0" y1="346.0" x2="658.0" y2="411.3" stroke="#536967" stroke-width="1"/>
 <text x="652.0" y="378.7" font-size="12" fill="#536967" text-anchor="middle" transform="rotate(-90 652.0 378.7)">1167</text>
 <text x="374.0" y="390.0" font-size="13" text-anchor="middle" fill="#536967">Lawn entrance</text>
-<text x="80.0" y="594.0" font-size="12" fill="#536967">1:50 at A3.  Dashed lines are mesh run fronts.  Rear boundary at top, north unverified.</text>
+<text x="80.0" y="594.0" font-size="12" fill="#536967">Not to scale. Dashed lines mark mesh run edges. Rear boundary at top, north unverified.</text>
 <text x="760" y="140" font-size="15" font-weight="bold" fill="#994524">What changed from C02</text>
 <text x="760" y="160" font-size="13">Skunk run moved off the right end to the front of</text>
 <text x="760" y="177" font-size="13">the skunk room, turned to 3000 × 1167. Same 3.5 m².</text>

@@ -1,5 +1,24 @@
+# Original site survey files and identifying photos
 private/
+*.[pP][dD][fF]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+*.[pP][nN][gG]
+*.[zZ][iI][pP]
+
+# Published plans, renders and builder pack
+!/PotG-C01.png
+!/PotG-C03.png
+!/PotG-builder-pack.pdf
+!/renders/PotG-C01/01-lawn.jpg
+!/renders/PotG-C01/02-lobby.jpg
+!/renders/PotG-C01/03-ronnie.jpg
+!/renders/PotG-C01/04-roof-off.jpg
+!/renders/PotG-C03/01-lawn.jpg
+!/renders/PotG-C03/02-lobby.jpg
+!/renders/PotG-C03/03-reptile-rooms.jpg
+!/renders/PotG-C03/04-roof-off.jpg
+
 __pycache__/
 .DS_Store
-.env*
-CLAUDE.md
